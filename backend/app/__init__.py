@@ -1,0 +1,1 @@
+"""ContractSentry demo application package."""
