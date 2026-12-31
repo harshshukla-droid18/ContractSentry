@@ -1,4 +1,4 @@
-fastapi==0.128.2
+fastapi==0.169.1
 uvicorn[standard]==0.48.0
 PyYAML==6.0.3
 python-multipart==0.0.29
