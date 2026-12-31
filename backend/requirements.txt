@@ -4,5 +4,5 @@ PyYAML==6.0.3
 python-multipart==0.0.29
 itsdangerous==2.2.0
 SQLAlchemy==2.0.50
-psycopg[binary]==3.2.13
+psycopg[binary]==3.3.11
 cryptography==46.0.3
